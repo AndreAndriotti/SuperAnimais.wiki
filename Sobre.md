@@ -48,6 +48,6 @@ Crianças e jovens, incluindo deficientes auditivos e visuais.
 
 ***
 
-## InfoCanva
+## InfoCanvas
 
-![InfoCanva](https://github.com/AndreAndriotti/Super_Animais/blob/main/Img_InfoCanva.png)
+![InfoCanva](https://github.com/AndreAndriotti/Super_Animais/blob/main/Img_InfoCanvas.png)
