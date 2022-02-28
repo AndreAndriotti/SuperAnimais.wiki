@@ -3,10 +3,10 @@
 ***
 
 ## Integrantes
-> * André Philipe Andriotti de Moraes
-> * Claudionor Domingues da Silva
-> * Gabriel Kazuiti Aiura
-> * Thayná Gomes da Silva
+> * André Philipe Andriotti de Moraes <br/> >>> TIA: 32013965
+> * Claudionor Domingues da Silva     <br/> >>> TIA: 32086784
+> * Gabriel Kazuiti Aiura             <br/> >>> TIA: 32047231
+> * Thayná Gomes da Silva             <br/> >>> TIA: 32092229
 
 ***
 
