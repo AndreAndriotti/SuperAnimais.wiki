@@ -44,4 +44,4 @@ Crianças e jovens, incluindo deficientes auditivos e visuais.
 
 * ### Requisitos de Software: <br/>
 1. Não apresentar _bugs_
-2. Inclusão dos deficientes  
+2. Inclusão de deficientes auditivos/visuais
