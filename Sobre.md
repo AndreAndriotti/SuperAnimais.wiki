@@ -45,3 +45,9 @@ Crianças e jovens, incluindo deficientes auditivos e visuais.
 * ### Requisitos de Software: <br/>
 1. Não apresentar _bugs_
 2. Inclusão de deficientes auditivos/visuais
+
+***
+
+## InfoCanva
+
+![InfoCanva](https://github.com/AndreAndriotti/Super_Animais/blob/main/Img_InfoCanva.png)
