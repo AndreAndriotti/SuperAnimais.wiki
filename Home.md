@@ -2,6 +2,14 @@
 
 ***
 
+## Integrantes
+> * André Philipe Andriotti de Moraes
+> * Claudionor Domingues da Silva
+> * Gabriel Kazuiti Aiura
+> * Thayná Gomes da Silva
+
+***
+
 ## Sobre
 
 * ### O problema ou oportunidade percebida: <br/>
