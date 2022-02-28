@@ -1,1 +1,1 @@
-Welcome to the Super_Animais wiki!
+Bem-Vindo a wiki de Super Ani+!
