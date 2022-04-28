@@ -1,4 +1,4 @@
-# Caso de Uso: _Insere Sequência_
+# Caso de Uso: _Inserir Sequência_
 
 ## Histórico de Revisão
 
@@ -8,12 +8,12 @@
 
 ***
 
-> Esta seção diz respeito ao caso de uso "Insere Sequência" do jogo _Super Ani+_ e suas especificações.
+> Esta seção diz respeito ao caso de uso "Inserir Sequência" do jogo _Super Ani+_ e suas especificações.
 
 |     |     |
 | --- | --- |
 | Identificador      | UC001          |
-| Nome               | Insere Sequência |
+| Nome               | Inserir Sequência |
 | Atores             | Jogador (principal) |
 | Sumário            | Permitir o jogador inserir sequências no decorrer da partida |
 | Complexidade       | Alta |
