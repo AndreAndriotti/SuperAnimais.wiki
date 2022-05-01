@@ -28,6 +28,6 @@
 
 | Ações do Ator                                            | Ações do Sistema                                         |
 | -------------------------------------------------------- | -------------------------------------------------------- |
-| 1. Jogador desliza o dedo sobre a tela de acordo com a sequência dos animais. | 2. Sistema armazena a direção inserida. <br/> 3. Sistema converte a direção em seu respectivo animal e o armazena na sequência do jogador. <br/> 4. Sistema compara a sequência original à sequência do jogador. <br/> 5. Sistema notifica de modo audiovisual se o jogador acertou a sequência. |<br/> 6. Caso o jogador acerte a sequência, sistema insere um animal à sequência original e incrementa a pontuação. <br/> 7. Caso o jogador erre a sequência, sistema encerra a partida e exibe a pontuação final. |
+| 1. Jogador desliza o dedo sobre a tela de acordo com a sequência dos animais. | 2. Sistema armazena a direção inserida. <br/> 3. Sistema converte a direção em seu respectivo animal e o armazena na sequência do jogador. <br/> 4. Sistema compara a sequência original à sequência do jogador. <br/> 5. Sistema notifica de modo audiovisual se o jogador acertou a sequência. <br/> 6. Caso o jogador acerte a sequência, sistema insere um animal à sequência original e incrementa a pontuação. <br/> 7. Caso o jogador erre a sequência, sistema encerra a partida e exibe a pontuação final. |
 
 ***
