@@ -1,3 +1,37 @@
+# Caso de Uso: _Iniciar partida_
+
+## Histórico de Revisão
+
+| Data | Versão | Descrição | Autores |
+| ---- | ------ | --------- | ----- |
+| 02/09/2022 | 1.0 | Especificação do Cenário | André Philipe Andriotti de Moraes <br/> Claudionor Domingues da Silva <br/> Gabriel Kazuiti Aiura <br/> Thayná Gomes da Silva |
+
+***
+
+> Esta seção diz respeito ao caso de uso "Iniciar partida" do jogo _Super Ani+_ e suas especificações.
+
+|     |     |
+| --- | --- |
+| Identificador      | UC002          |
+| Nome               | Iniciar partida |
+| Atores             | Jogador (principal) |
+| Sumário            | Permitir o jogador iniciar a partida |
+| Complexidade       | Baixa |
+| Pré-condições      | Jogo inicializada <br/> Tela Menu apresentada |
+| Pós-condições      | Partida inicializada |
+| Pontos de Inclusão | Não há |
+| Pontos de Extensão | Não há |
+
+***
+
+## Fluxo Principal
+
+| Ações do Ator                                            | Ações do Sistema                                         |
+| -------------------------------------------------------- | -------------------------------------------------------- |
+| 1. Jogador toca uma vez na tela para iniciar a partida. | 2. Sistema identifica a entrada do usuário. <br/> 3. Sistema inicializa as variáveis de pontuação e sequências. <br/> 4. Sistema exibe interface da tela de jogo. |
+
+***
+
 # Caso de Uso: _Inserir Sequência_
 
 ## Histórico de Revisão
@@ -12,7 +46,7 @@
 
 |     |     |
 | --- | --- |
-| Identificador      | UC001          |
+| Identificador      | UC002          |
 | Nome               | Inserir Sequência |
 | Atores             | Jogador (principal) |
 | Sumário            | Permitir o jogador inserir sequências no decorrer da partida |
